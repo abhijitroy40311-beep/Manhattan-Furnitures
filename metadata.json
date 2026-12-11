@@ -1,0 +1,6 @@
+{
+  "name": "Manhattan Furnitures",
+  "description": "Furniture showroom and customized furniture retailer at Baleshwar Square, SG Highway, Opposite ISKCON Temple, Satellite, Ahmedabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "enquiryId": "MFC-15695GM7",
+    "type": "customization",
+    "receivedAt": "2026-12-11T07:36:51.569Z",
+    "payload": {
+      "customerName": "Aarav Patel",
+      "phone": "+91 98250 12345",
+      "category": "Customizable Sofa",
+      "material": "Fabric Upholstery",
+      "colour": "Warm Ivory",
+      "sizeRequirements": "10 ft x 8 ft L-shape",
+      "message": "Looking for soft linen upholstery."
+    }
+  },
+  {
+    "enquiryId": "MF-4226MLQO",
+    "type": "contact",
+    "receivedAt": "2026-12-11T07:36:54.226Z",
+    "payload": {
+      "fullName": "Meera Shah",
+      "phone": "+91 98250 54321",
+      "email": "",
+      "interest": "Dining Tables",
+      "message": "Interested in visiting the showroom this weekend to see dining sets."
+    }
+  }
+]
